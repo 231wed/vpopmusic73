@@ -87,7 +87,7 @@
 
         .like-section {
             margin-top: 35px;
-            margin-bottom: 50px;
+            margin-bottom: 30px;
             text-align: center;
         }
 
@@ -136,6 +136,25 @@
             margin-top: 8px;
         }
 
+        /* BOTTOM RIGHT IMAGE */
+
+        .footer-image {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 20px;
+            margin-bottom: 100px;
+            padding-right: 100px;
+        }
+
+        .footer-image img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border: 3px solid #eb8221;
+            box-shadow: 0 0 15px #eb9001;
+            border-radius: 16px;
+        }
+
         @media (max-width: 600px) {
             .header {
                 flex-direction: column;
@@ -159,6 +178,16 @@
 
             .enjoy {
                 font-size: 28px;
+            }
+
+            .footer-image {
+                justify-content: center;
+                padding-right: 0;
+            }
+
+            .footer-image img {
+                width: 160px;
+                height: 160px;
             }
         }
     </style>
@@ -202,6 +231,15 @@
         <div id="likeStatus">
             Connecting to Firebase...
         </div>
+    </div>
+
+    <!-- BOTTOM RIGHT IMAGE -->
+
+    <div class="footer-image">
+        <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw4L9ma9bTEYupRZtgpx_btOkLcdyq5tnFZ0qWvUm-l0pPEIO8fO1MPPw&s=10"
+            alt="VPop Music Night illustration"
+        >
     </div>
 
     <!-- FIREBASE -->
